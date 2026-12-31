@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:35:12.377Z",
+  "generatedAt": "2026-12-31T14:46:13.488Z",
   "source": "arxiv",
   "topics": [
     {
@@ -24,6 +24,11 @@
     }
   ],
   "runs": [
+    {
+      "file": "2026-12-31.json",
+      "date": "2026-12-31",
+      "count": 93
+    },
     {
       "file": "2026-12-30.json",
       "date": "2026-12-30",
@@ -318,18 +323,13 @@
       "file": "2026-10-28.json",
       "date": "2026-10-28",
       "count": 113
-    },
-    {
-      "file": "2026-10-27.json",
-      "date": "2026-10-27",
-      "count": 133
     }
   ],
   "report": [
     {
       "topic": "Optimal Transport",
       "ok": true,
-      "count": 38,
+      "count": 36,
       "query": "(ti:\"optimal transport\" OR abs:\"optimal transport\" OR ti:wasserstein OR abs:wasserstein OR ti:sinkhorn OR abs:sinkhorn OR ti:\"schrodinger bridge\" OR abs:\"schrodinger bridge\" OR ti:gromov-wasserstein OR abs:gromov-wasserstein OR ti:\"entropic regularization\" OR abs:\"entropic regularization\") AND (cat:math.OC OR cat:math.PR OR cat:stat.ML OR cat:cs.LG)"
     },
     {
@@ -341,7 +341,7 @@
     {
       "topic": "Stochastic Analysis & SDEs",
       "ok": true,
-      "count": 20,
+      "count": 19,
       "query": "(ti:\"stochastic differential equation\" OR abs:\"stochastic differential equation\" OR ti:\"neural sde\" OR abs:\"neural sde\" OR ti:\"rough path\" OR abs:\"rough path\" OR ti:\"signature kernel\" OR abs:\"signature kernel\" OR ti:mckean-vlasov OR abs:mckean-vlasov OR ti:\"backward stochastic differential\" OR abs:\"backward stochastic differential\" OR ti:\"stochastic control\" OR abs:\"stochastic control\") AND (cat:math.PR OR cat:math.OC OR cat:stat.ML OR cat:cs.LG)"
     },
     {
